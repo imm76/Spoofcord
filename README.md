@@ -2,7 +2,7 @@
 
 A simple Windows tool to spoof Discord game activity without actually installing or running the games. Made with PowerShell + WPF, so you don't need Python or any extra runtimes.
 
-![preview](assets/preview.png)
+![preview](assets/preview.PNG)
 
 ## What it does
 - Pulls the verified game list straight from Discord's API (caches it locally for 24h so it opens fast)
@@ -14,7 +14,7 @@ A simple Windows tool to spoof Discord game activity without actually installing
 ## How to use
 1. Download the repo
 2. Make sure the Discord desktop app is open and game activity is enabled in settings
-3. Double click `Baslat.bat`
+3. Double click `start.bat`
 4. Pick your games, set the seconds per game, and hit **Start**
 
 ## Notes
